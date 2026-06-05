@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python)",
+      "Bash(python -c ' *)",
+      "Bash(Out-File -FilePath \"c:\\\\miisionEntreprise\\\\FINAL\\\\cells_index.txt\" -Encoding utf8)",
+      "Bash(Get-Content \"c:\\\\miisionEntreprise\\\\FINAL\\\\cells_index.txt\")",
+      "PowerShell(New-Item -ItemType Directory -Force -Path \"c:\\\\miisionEntreprise\\\\FINAL\\\\pages\")",
+      "PowerShell(New-Item -ItemType Directory -Force -Path \"c:\\\\miisionEntreprise\\\\FINAL\\\\artifacts\")",
+      "PowerShell(Get-ChildItem -Path \"c:\\\\miisionEntreprise\\\\FINAL\" -Recurse | Where-Object { -not $_.PSIsContainer } | Select-Object FullName, Length | Format-Table -AutoSize)"
+    ]
+  }
+}
