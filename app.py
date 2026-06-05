@@ -29,6 +29,7 @@ with st.sidebar:
 3. 🔍 CV Matching
 4. 🗂️ Job Clustering
 5. 🎯 Recruitment Potential
+6. 🧠 CV Deep Learning
 """)
     if ARTIFACTS_READY:
         with open("artifacts/metadata.json", "r", encoding="utf-8") as f:
@@ -111,6 +112,15 @@ with cols2[1]:
             f"**Model:** {meta.get('obj5_model', 'HistGradientBoosting')}  \n"
             f"**Accuracy:** {meta.get('obj5_accuracy', '—')}  \n"
             f"**ROC-AUC:** {meta.get('obj5_roc_auc', '—')}")
+
+cols3 = st.columns(1)
+with cols3[0]:
+    st.info("### 🧠 Obj 6 — CV Deep Learning Classification\n"
+            "Classifies a CV image as **Dev** or **Data** domain using a **BiLSTM** trained on "
+            "OCR-extracted text. Also detects **Senior / Junior** seniority via keyword analysis.\n\n"
+            "**Model:** BiLSTM (bidirectional, 2 layers)  \n"
+            "**Val Accuracy:** 76.67%  \n"
+            "**Input:** CV image → Tesseract OCR → text sequence")
 
 st.divider()
 
